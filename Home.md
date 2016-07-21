@@ -19,4 +19,4 @@ resource
 
 [高等C語言](https://www.gitbook.com/book/shengwen1997/program_with_c/details)
 
-[0xlab 一年來的開發狀態更新](http://jserv.blogspot.tw/2011/08/0xlab.html)8
+[0xlab 一年來的開發狀態更新](http://jserv.blogspot.tw/2011/08/0xlab.html)

@@ -14,7 +14,7 @@
 
 about gdb problem on mac
 
-[official document BUilding on Darwin](https://sourceware.org/gdb/wiki/BuildingOnDarwin)
+[official document Building on Darwin](https://sourceware.org/gdb/wiki/BuildingOnDarwin)
 
 [Codesign gdb on Mac OS X Yosemite (10.10.2)](http://andresabino.com/2015/04/14/codesign-gdb-on-mac-os-x-yosemite-10-10-2/)
 
