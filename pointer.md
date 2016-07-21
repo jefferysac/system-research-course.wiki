@@ -3,9 +3,9 @@
 
 [通过 GDB 学习 C 语言](http://blog.jobbole.com/87482/)
 
-[2016W5嵌入式系統實作-課程筆記](http://good5dog5.github.io/2016/03/22/embedded_system-note/0)
+[2016W5嵌入式系統實作-課程筆記](http://good5dog5.github.io/2016/03/22/embedded_system-note/)
 
-[如何在指针中隐藏数据？](http://blog.jobbole.com/83213/)i
+[如何在指针中隐藏数据？](http://blog.jobbole.com/83213/)
 
 [C语言内存地址基础](http://blog.jobbole.com/44845/)
 
@@ -28,7 +28,7 @@ set certification name
 
 identity type self signed root
 
-![](gdb_fix_demo_2.png =500x)
+[](gdb_fix_demo_2.png =500x)
 
 after a lot of continue
 

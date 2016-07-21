@@ -84,13 +84,6 @@ your company failed for one project open source?
 you should probably leave
 
 each culture has it`s advance
-I am imaginary cartoon culture
-
-
-machine view picture
-reconize algotithm
-and human teach it
-and so on
 
 apple`s biocore is even  better thn big.Little
 how?
@@ -102,9 +95,6 @@ shell
 
 big LITTLE
 
-what the fuck have I done in the year?
-practice practice to describe
-
 as a engineer you can`t and shouldn`t have only concept
 engineer is for solving problem
 
@@ -114,24 +104,12 @@ tasklet
 preemtiion
 
 information unequal
-now is not from transparent is from no node
+now is not from transparent is from lack of node
 
 if you are prof don`t use graph
 
-file grade system
-grade the hackpad file
-
 a simple function
 idea behind isn`t as simple, find it.
-
-04-key
-
-pipeline stage
-Endianness
-spinlock
-
-
-
 
 
 

@@ -1,18 +1,28 @@
-aster 0xlab
+
+04-key
+
+pipeline stage
+Endianness
+spinlock
+
+* aster 0xlab
+
 this sbould be interesting
 
-optimized memcpy
+* optimized memcpy
+
 try the best algorithm don`t be affected by wrong answer
 for each different srtucture the answer can be different
 
-bubble sorting
+* bubble sorting
+
 this is an interesting an dimportant issue for these day
 can affect over 1 billion of machine and future
 
-binary search tree
+* binary search tree
 
 the art of programming
 a great book
 
-osdi
+* osdi
 the top of the top conf

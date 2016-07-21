@@ -1,16 +1,17 @@
 Welcome to the system-research-course wiki!
 
 
-this repository is for truely mastering the modern computer system store all the research ,note , learning and code and benefit the people also earge to learning the computer system
+this repository is for truely learning and mastering the modern computer system store all the research ,note , learning and code and for  benefit the people also earge to learning the computer system
 
 because to research the further world of science we need the power of mastering computer
 
-if you are interestinvg in the project or have any idea here is always welcome to discuss
+if you feel it's interesting in the project or have any brilliant fun idea , here is always welcome to discuss
 
-other resource
+resource
 
-hackpad of course : https://hackpad.com/2016-jefferysac-JXqJ6q6fHbE
 [2016年暑期系統軟體課程：台中場次](https://embedded2016.hackpad.com/ep/pad/static/Qzx0Rs7icx7)
+
+[2016 年暑期系統軟體課程：台北場次](https://embedded2016.hackpad.com/ep/pad/static/j3QzlXa3hiq)
 
 [Compiler的多元應用](https://embedded2015.hackpad.com/Compiler-rtfoECtyuOd)
 
