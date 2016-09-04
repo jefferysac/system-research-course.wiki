@@ -37,3 +37,6 @@ remember to set the keychain to System
 ![](gdb_fix_demo_3.png =500x)
 
 test
+
+it seems not work at newest mac certification 
+still figuring out why?
